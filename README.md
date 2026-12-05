@@ -23,14 +23,14 @@ Versão do Packet Tracer: 9.0.1
 | Dispositivo | Interface | IP | Máscara | Gateway |
 |---|---|---|---|---|
 | Router R1 | GigabitEthernet0/0/0 | 192.168.1.1 | 255.255.255.0 | - |
-| Servidor | FastEthernet0/4 | 192.168.1.10 | 255.255.255.0 | 192.168.1.1 |
-| PC | FastEthernet0/1 | 192.168.1.20 | 255.255.255.0 | 192.168.1.1 |
-| Laptop | FastEthernet0/2 | 192.168.1.21 | 255.255.255.0 | 0.0.0.0 |
+| Servidor | Switch Fa0/4 | 192.168.1.10 | 255.255.255.0 | 192.168.1.1 |
+| PC | Switch Fa0/1 | 192.168.1.20 | 255.255.255.0 | 192.168.1.1 |
+| Laptop | Switch Fa0/2 | 192.168.1.21 | 255.255.255.0 | 192.168.1.1 |
 
 ## Configuração
 
 - [Configuração do router](configs/router.txt)
-- [Configuração do switch](configs/swtich.txt)
+- [Configuração do switch](configs/switch.txt)
 
 ## Testes e resultados
 
@@ -50,6 +50,11 @@ Confirma a conectividade com o servidor na rede local.
 
 ![Ping do laptop para o servidor](imagens/ping-laptop-servidor.PNG)
 
+### Ping do PC para o router
+Confirma a conectividade com o gateway.
+
+![Ping do PC para o router](imagens/ping-pc-router.PNG)
+
 ### Acesso HTTP pelo navegador
 
 Confirma que o serviço web do servidor responde.
@@ -63,6 +68,8 @@ Confirma que o serviço web do servidor responde.
 |---|---|---|
 | 192.168.1.1 (router) | 100% de perda | O gateway está fora do ar |
 | 192.168.1.10 (servidor) | 0% de perda | O tráfego local não passa pelo router |
+
+![Ping para o gateway com o router desligado](imagens/ping-router-desligado-gateway.PNG)
 
 O servidor continuou respondendo porque está na mesma rede do computador de origem. A comunicação passa apenas pelo switch, e o router só é necessário para alcançar outras redes.
 
