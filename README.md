@@ -30,7 +30,7 @@ Versão do Packet Tracer: 9.0.1
 ## Configuração
 
 - [Configuração do router](configs/router.txt)
-- [Configuração do switch](configs/switch.txt)
+- [Configuração do switch](configs/swtich.txt)
 
 ## Testes e resultados
 
