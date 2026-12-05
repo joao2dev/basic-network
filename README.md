@@ -6,7 +6,7 @@ Montar uma rede local no Cisco Packet Tracer, configurar o endereçamento IP e v
 
 ## Topologia
 
-![Topologia da rede](imagens/topologia-certa.PNG)
+![Topologia da rede](imagens/topologia.PNG)
 
 ## Equipamentos
 
