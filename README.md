@@ -6,7 +6,7 @@ Montar uma rede local no Cisco Packet Tracer, configurar o endereçamento IP e v
 
 ## Topologia
 
-![Topologia da rede](imagens/topologia.png)
+![Topologia da rede](imagens/topologia.PNG)
 
 ## Equipamentos
 
@@ -38,23 +38,23 @@ Versão do Packet Tracer: 9.0.1
 
 A interface GigabitEthernet0/0/0 está `up/up`. As demais não são usadas e permanecem desligadas.
 
-![Saída do show ip interface brief](imagens/show-ip-interface-brief.png)
+![Saída do show ip interface brief](imagens/show-ip-interface-brief.PNG)
 
 ### Ping do PC para o servidor
 
 Confirma a conectividade com o servidor na rede local.
 
-![Ping do PC para o servidor](imagens/ping-pc-servidor.png)
+![Ping do PC para o servidor](imagens/ping-pc-servidor.PNG)
 
 ### Ping do laptop para o servidor
 
-![Ping do laptop para o servidor](imagens/ping-laptop-servidor.png)
+![Ping do laptop para o servidor](imagens/ping-laptop-servidor.PNG)
 
 ### Acesso HTTP pelo navegador
 
 Confirma que o serviço web do servidor responde.
 
-![Acesso ao servidor pelo navegador](imagens/navegador-servidor.png)
+![Acesso ao servidor pelo navegador](imagens/navegador-servidor.PNG)
 
 ### Router desligado
 
