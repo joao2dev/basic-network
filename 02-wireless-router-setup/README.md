@@ -2,7 +2,7 @@
 
 Configuração completa de uma rede doméstica no Cisco Packet Tracer: da entrada do cabo da operadora até os clientes com e sem fio acessando a internet.
 
-![Topologia](topology.png)
+![Topologia](topology.png.PNG)
 
 ## Cenário
 
